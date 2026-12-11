@@ -13,7 +13,7 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Visibility & license | Public · `Apache-2.0` (`main` [`2df3f875`](https://github.com/Colorado-Startups/perkules/commit/2df3f875)) |
+| Visibility & license | Public · `Apache-2.0` (`main` [`5c1efc83`](https://github.com/Colorado-Startups/perkules/commit/5c1efc83)) |
 | Stack | `GitHub + Cloudflare Free Edge + AI Desktop MCP` (`$0` Free Tier ready) |
 | Buckets | `3` (`incorporated`, `funded_or_partner`, `sponsor_exclusive`) |
 | MCP tools (`/mcp`) | `4` (`list_perks`, `match_perks`, `check_perk_traps`, `get_savings_summary`) |
@@ -31,11 +31,13 @@ flowchart LR
 
 ## 🎯 Next Session Pickup ([Board `#32`](https://github.com/orgs/Colorado-Startups/projects/32), Ordered `P1` to `P2`)
 
-| Pos | Priority | Status | Issue | Action |
+| Pos | Priority | Status | Item | Action |
 | ---: | :---: | --- | --- | --- |
 | `0` | `P1` | `Todo` | [`#1`](https://github.com/Colorado-Startups/perkules/issues/1) | `feat(sync): automated startup-credits catalog sync script and Action` |
 | `1` | `P1` | `Todo` | [`#2`](https://github.com/Colorado-Startups/perkules/issues/2) | `ops(deploy): deploy reference Perkules Cloudflare Worker demo with D1 and /mcp` |
 | `2` | `P2` | `Todo` | [`#3`](https://github.com/Colorado-Startups/perkules/issues/3) | `feat(sponsors): self-serve local sponsor perk PR template and JSON validator` |
+| `Done` | `P1` | `Done` | [`2df3f875`](https://github.com/Colorado-Startups/perkules/commit/2df3f875) | `feat: initial Perkules OSS Hub shipped (D1 schema/seeds, matcher, trap guard, SSR UI, /mcp, CI)` |
+| `Done` | `P1` | `Done` | [`PR #4`](https://github.com/Colorado-Startups/perkules/pull/4) | `docs: style Mermaid in Brand Navy and link Wiki and Project #32` (`5c1efc83`) |
 
 ## 📚 Canonical Docs
 
