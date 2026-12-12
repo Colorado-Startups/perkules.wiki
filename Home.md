@@ -36,6 +36,7 @@ flowchart LR
 | `0` | `P1` | `Todo` | [`#1`](https://github.com/Colorado-Startups/perkules/issues/1) | `feat(sync): automated startup-credits catalog sync script and Action` |
 | `1` | `P1` | `Todo` | [`#2`](https://github.com/Colorado-Startups/perkules/issues/2) | `ops(deploy): deploy reference Perkules Cloudflare Worker demo with D1 and /mcp` |
 | `2` | `P2` | `Todo` | [`#3`](https://github.com/Colorado-Startups/perkules/issues/3) | `feat(sponsors): self-serve local sponsor perk PR template and JSON validator` |
+| `3` | `P1` | `Todo` | [`#5`](https://github.com/Colorado-Startups/perkules/issues/5) | [Ecosystem Alignment](Ecosystem-Alignment): Free Linux OSS, 13-surface MCP (`server.json`), TS 100% |
 | `Done` | `P1` | `Done` | [`2df3f875`](https://github.com/Colorado-Startups/perkules/commit/2df3f875) | `feat: initial Perkules OSS Hub shipped (D1 schema/seeds, matcher, trap guard, SSR UI, /mcp, CI)` |
 | `Done` | `P1` | `Done` | [`PR #4`](https://github.com/Colorado-Startups/perkules/pull/4) | `docs: style Mermaid in Brand Navy and link Wiki and Project #32` (`5c1efc83`) |
 
